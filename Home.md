@@ -15,7 +15,7 @@
 
 ### Future Functions
 
->>  We're working on some great new features for the next release, including adding:
+>>  We're working on some new features for the next release:
 
 * Personal Information
 * Contact Details
@@ -26,6 +26,5 @@
 ***
 
 ### **Disclaimer: This is a Student Assignment use at own risk**
-
 
 ***
