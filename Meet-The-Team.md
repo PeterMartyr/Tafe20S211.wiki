@@ -1,4 +1,3 @@
-# Meet The Team
 
 ### Project Lead
 Claudio Pietromartire 
