@@ -13,16 +13,6 @@
 * Manage view of accounts
 * Generate monthly transaction reports
 
-### Future Functions
-
->>  We're working on some new features for the next release:
-
-* Personal Information
-* Contact Details
-* Appointments
-* Shopping List
-
-
 ***
 
 ### **Disclaimer: This is a Student Assignment use at own risk**
