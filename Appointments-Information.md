@@ -1,5 +1,4 @@
-## Appointments Information
-
+## Create your Appointment
 
 ### Current Features
  *  Create new Appointment with location and time
