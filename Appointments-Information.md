@@ -1,4 +1,4 @@
-## Create your Appointment
+## Make an Appointment
 
 ### Current Features
  *  Create new Appointment with location and time
