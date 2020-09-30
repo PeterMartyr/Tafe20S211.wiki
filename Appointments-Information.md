@@ -1,4 +1,5 @@
 ## Make an Appointment
+Our features help you organize, manage a meeting effectively
 
 ### Current Features
  *  Create new Appointment with location and time
